@@ -1,0 +1,51 @@
+CustomerID,CustomerName,City,Segment
+C001,Aarav Sharma,Mumbai,Consumer
+C002,Priya Reddy,Delhi,Corporate
+C003,Rohan Patel,Bengaluru,Corporate
+C004,Sneha Iyer,Hyderabad,Consumer
+C005,Vikram Khan,Chennai,Consumer
+C006,Ananya Gupta,Pune,Corporate
+C007,Kiran Nair,Kolkata,Corporate
+C008,Divya Singh,Jaipur,Corporate
+C009,Arjun Rao,Kochi,Corporate
+C010,Meera Mehta,Indore,Consumer
+C011,Rahul Kumar,Mumbai,Consumer
+C012,Kavya Das,Delhi,Home Office
+C013,Nikhil Joshi,Bengaluru,Consumer
+C014,Pooja Pillai,Hyderabad,Corporate
+C015,Sanjay Verma,Chennai,Home Office
+C016,Ritu Chopra,Pune,Corporate
+C017,Manoj Menon,Kolkata,Consumer
+C018,Shreya Bose,Jaipur,Corporate
+C019,Varun Kaur,Kochi,Home Office
+C020,Neha Shetty,Indore,Consumer
+C021,Aditya Sharma,Mumbai,Corporate
+C022,Lakshmi Reddy,Delhi,Consumer
+C023,Rajesh Patel,Bengaluru,Corporate
+C024,Simran Iyer,Hyderabad,Corporate
+C025,Karthik Khan,Chennai,Consumer
+C026,Deepa Gupta,Pune,Consumer
+C027,Amit Nair,Kolkata,Consumer
+C028,Nisha Singh,Jaipur,Home Office
+C029,Suraj Rao,Kochi,Home Office
+C030,Anita Mehta,Indore,Consumer
+C031,Vivek Kumar,Mumbai,Home Office
+C032,Pallavi Das,Delhi,Consumer
+C033,Harish Joshi,Bengaluru,Home Office
+C034,Gauri Pillai,Hyderabad,Consumer
+C035,Naveen Verma,Chennai,Corporate
+C036,Swati Chopra,Pune,Consumer
+C037,Rakesh Menon,Kolkata,Corporate
+C038,Ishita Bose,Jaipur,Corporate
+C039,Mohan Kaur,Kochi,Consumer
+C040,Rekha Shetty,Indore,Consumer
+C041,Tarun Sharma,Mumbai,Home Office
+C042,Anjali Reddy,Delhi,Corporate
+C043,Sameer Patel,Bengaluru,Corporate
+C044,Kavita Iyer,Hyderabad,Corporate
+C045,Deepak Khan,Chennai,Home Office
+C046,Shalini Gupta,Pune,Consumer
+C047,Arun Nair,Kolkata,Home Office
+C048,Preeti Singh,Jaipur,Corporate
+C049,Vinod Rao,Kochi,Corporate
+C050,Sunita Mehta,Indore,Corporate
