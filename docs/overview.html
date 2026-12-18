@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retail Sales Analysis – Project Overview</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #17232b; line-height: 1.55; }
+  h1 { font-size: 28px; } h2 { margin-top: 32px; color: #2a66b0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #b0bcc3; padding: 6px 10px; text-align: left; }
+  th { background: #e2ecf8; }
+  .num { text-align: right; }
+  .callout { background: #e3f3ea; border-left: 4px solid #2f8a55; padding: 10px 14px; }
+  code { background: #f5f7f8; padding: 1px 5px; }
+</style>
+</head>
+<body>
+<h1>Retail Sales Analysis – Alteryx Designer</h1>
+<p>A five-lesson learning project. One workflow takes raw, messy sales data for an
+electronics retailer, cleans it, and answers five business questions. It produces
+six Excel outputs and an automated PDF report. The workflow is recreated in
+Python (<code>workflow.py</code>), one function per Alteryx tool.</p>
+
+<div class="callout">Every branch reconciles to the same Q1 2026 total:
+<strong>₹12,24,000</strong> across 50 orders — no rows lost or double-counted.</div>
+
+<h2>The five lessons</h2>
+<table>
+<tr><th>Lesson</th><th>Question</th><th>New tools</th><th>Output</th></tr>
+<tr><td>1 · Regional Sales</td><td>How much did each region sell?</td><td>Input Data, Select, Data Cleansing, Unique, Formula, Summarize, Output Data</td><td>region_sales.xlsx</td></tr>
+<tr><td>2 · Customer Segment</td><td>Which customer segment brings the most sales?</td><td>Join, Sort</td><td>segment_sales.xlsx</td></tr>
+<tr><td>3 · Top Products</td><td>Which orders are above ₹20,000, and what are the top 5 products?</td><td>Filter, Sample</td><td>high_value_orders.xlsx, top_products.xlsx</td></tr>
+<tr><td>4 · Monthly Trend</td><td>How do sales change month by month, by region?</td><td>DateTime, Cross Tab</td><td>monthly_sales.xlsx, month_region_sales.xlsx</td></tr>
+<tr><td>5 · Sales Report</td><td>Can we produce a ready-to-share PDF report?</td><td>Table, Report Text, Layout, Render</td><td>region_report.pdf</td></tr>
+</table>
+
+<h2>Results (Q1 2026)</h2>
+<table>
+<tr><th>Measure</th><th class="num">Sales</th></tr>
+<tr><td>North (top region)</td><td class="num">₹4,24,400</td></tr>
+<tr><td>Consumer (top segment)</td><td class="num">₹5,71,000</td></tr>
+<tr><td>Laptop (top product, 68% of sales)</td><td class="num">₹8,35,000</td></tr>
+<tr><td>January 2026</td><td class="num">₹3,32,300</td></tr>
+<tr><td>February 2026</td><td class="num">₹4,23,000</td></tr>
+<tr><td>March 2026</td><td class="num">₹4,68,700</td></tr>
+</table>
+<p>Sales rose month by month, while the West region fell sharply in March.
+One order (1021) has no region and is kept visible in the outputs as (Blank).</p>
+
+<h2>Data</h2>
+<p><code>Data/sales_data.csv</code> — 50 orders (Jan–Mar 2026) plus one deliberate
+duplicate, with mixed-case and padded region names, blank values and numbers
+stored as text, for cleaning practice. <code>Data/customers.csv</code> — 50
+customers with name, city and segment, joining on <code>CustomerID</code>.
+This is a generated practice dataset; the names and figures are not real.</p>
+</body>
+</html>
