@@ -1,0 +1,20 @@
+# Alteryx automatic backups
+*.bak
+
+# Office lock files created while a file is open
+~$*
+
+# Stray outputs in the project root (outputs belong in their lesson folder)
+/*.xlsx
+/*.pdf
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
