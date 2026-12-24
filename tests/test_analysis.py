@@ -11,6 +11,7 @@ from workflow import (
     load_customers,
     month_region_sales,
     monthly_sales,
+    regional_performance,
     regional_sales,
     segment_sales,
     top_products,
@@ -73,3 +74,20 @@ def test_blank_region_is_kept_visible():
     assert len(order) == 1 and order.iloc[0]["Region"] == "(Blank)"
     regions = regional_sales(df).set_index("Region")["SalesAmount"]
     assert regions["(Blank)"] == 18_000
+
+
+def test_regional_performance_share_and_average():
+    import pytest
+
+    df = load_and_clean()
+    perf = regional_performance(df)
+    assert perf["SalesAmount"].sum() == TOTAL
+    assert perf["SalesAmount"].is_monotonic_decreasing
+    assert perf.iloc[0]["Region"] == "North"
+    # Shares cover the whole total (allowing for rounding to 2 decimals).
+    assert abs(perf["SalesSharePct"].sum() - 100.0) < 0.1
+    north = perf.set_index("Region").loc["North"]
+    assert north["AvgOrderValue"] == round(424_400 / north["Orders"], 2)
+    assert "(Blank)" in set(perf["Region"])
+    with pytest.raises(ValueError):
+        regional_performance(df.iloc[0:0])
