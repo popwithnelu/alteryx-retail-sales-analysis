@@ -76,6 +76,26 @@ def regional_sales(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+def regional_performance(df: pd.DataFrame) -> pd.DataFrame:
+    """Summarize by Region, then Formula: average order value and sales share.
+
+    Extends Lesson 1's regional totals with two derived columns so regions
+    can be compared on order quality (AvgOrderValue) and contribution
+    (SalesSharePct, shares sum to 100) as well as raw sales. Regions are
+    sorted by SalesAmount descending; the blank region stays visible.
+    Raises ValueError for an empty frame or a zero total.
+    """
+    if df.empty:
+        raise ValueError("regional_performance needs at least one order")
+    total = df["SalesAmount"].sum()
+    if total == 0:
+        raise ValueError("regional_performance needs a non-zero sales total")
+    out = regional_sales(df).copy()
+    out["AvgOrderValue"] = (out["SalesAmount"] / out["Orders"]).round(2)
+    out["SalesSharePct"] = (100 * out["SalesAmount"] / total).round(2)
+    return out.reset_index(drop=True)
+
+
 # ---------------------------------------------------------------- lesson 2
 def segment_sales(df: pd.DataFrame, customers: pd.DataFrame) -> pd.DataFrame:
     """Join on CustomerID, Summarize by Segment, Sort descending."""

@@ -124,6 +124,7 @@ Every branch reconciles to the same total of **₹12,24,000** across 50 orders.
 - **Top product:** Laptop, ₹8,35,000 (68% of sales)
 - **Trend:** sales rose from ₹3,32,300 in January to ₹4,68,700 in March, while West fell sharply in March
 - **Data quality:** one order (1021) has no region and is kept visible in the outputs
+- **Regional performance:** `regional_performance()` in `workflow.py` extends the Lesson 1 totals with average order value and sales share — North leads on both (₹30,314.29 average across 14 orders, 34.67% of Q1 sales), ahead of South (22.06%), East (21.39%) and West (20.41%)
 
 ## Author
 
